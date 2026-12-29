@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "0 18 * * *" # 매일 한국 시간 새벽 3시
   workflow_dispatch: # Actions 탭에서 직접 실행할 수 있게
+  push: # README나 이 파일을 커밋하면 바로 한 번 실행
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - ".github/workflows/stats.yml"
 
 permissions:
   contents: write
