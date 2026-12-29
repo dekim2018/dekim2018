@@ -21,8 +21,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?color_snake=#1F4D3A&color_dots=#EBEDF0,#D4ECC0,#B8E04A,#5F9A3C,#1F4D3A
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#B8E04A
+            dist/github-snake.svg?color_snake=#0033B3&color_dots=#EBEDF0,#C6E7C9,#8FCB94,#4FA35A,#067D17
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#6AAB73
 
       - name: output 브랜치에 올리기
         uses: crazy-max/ghaction-github-pages@v4
