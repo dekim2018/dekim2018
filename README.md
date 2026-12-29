@@ -12,11 +12,18 @@
   <img src="https://komarev.com/ghpvc/?username=dekim2018&label=Visitors&color=871094&style=flat-square" alt="방문자 수" />
 </p>
 
-## 안녕하세요, 백엔드 개발자 김다은입니다
+<br />
+<br />
 
-**결제와 정산 서비스 4개를 운영한 3년차 Java, Spring Boot 백엔드 개발자입니다.**
+## Hi, I'm Daeun Kim
 
-## 대표 프로젝트
+안녕하세요, 풀스택 개발자 김다은입니다.<br />
+결제와 정산 서비스 4개를 실무에서 직접 운영한 3년차 Java, Spring Boot 백엔드 중심 개발자입니다.
+
+<br />
+<br />
+
+## Featured Projects
 
 <table>
   <tr>
@@ -57,7 +64,9 @@
   </tr>
 </table>
 
-## 기술
+<br />
+
+## Tech Stack
 
 <table>
   <tr>
@@ -79,13 +88,6 @@
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/elasticsearch/elasticsearch-original.svg" width="40" height="40" alt="Elasticsearch" title="Elasticsearch" />
     </td>
     <td align="center" valign="top" width="20%">
-      <b>Frontend</b>
-      <br /><br />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" width="40" height="40" alt="Vue.js" title="Vue.js" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nuxtjs/nuxtjs-original.svg" width="40" height="40" alt="Nuxt" title="Nuxt" />
-    </td>
-    <td align="center" valign="top" width="20%">
       <b>DevOps</b>
       <br /><br />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" title="Linux" />
@@ -94,6 +96,13 @@
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" width="40" height="40" alt="AWS" title="AWS" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="40" height="40" alt="GitHub Actions" title="GitHub Actions" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git" />
+    </td>
+    <td align="center" valign="top" width="20%">
+      <b>Frontend</b>
+      <br /><br />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" width="40" height="40" alt="Vue.js" title="Vue.js" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nuxtjs/nuxtjs-original.svg" width="40" height="40" alt="Nuxt" title="Nuxt" />
     </td>
     <td align="center" valign="top" width="20%">
       <b>AI</b>
@@ -107,7 +116,9 @@
   </tr>
 </table>
 
-## GitHub 활동
+<br />
+
+## GitHub Activity
 
 <p align="center">
   <img height="160" src="./profile/stats.svg" alt="GitHub Stats" />
