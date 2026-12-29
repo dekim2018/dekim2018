@@ -28,7 +28,7 @@ jobs:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&title_color=0033B3&icon_color=00627A&text_color=080808&bg_color=F7F8FA&border_color=EBECF0&ring_color=871094&rank_icon=github
           path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN }} # 계정 통계를 읽는 개인 토큰 (read:user)
 
       - name: 많이 쓴 언어 카드 만들기
         uses: readme-tools/github-readme-stats-action@v1
@@ -36,7 +36,7 @@ jobs:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&title_color=0033B3&text_color=080808&bg_color=F7F8FA&border_color=EBECF0
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN }} # 계정 통계를 읽는 개인 토큰 (read:user)
 
       - name: 만든 카드 저장하기
         run: |
