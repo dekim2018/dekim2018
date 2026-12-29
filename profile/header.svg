@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="272" viewBox="0 0 840 272" role="img" aria-labelledby="title desc" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="title">김다은, 결제와 정산 백엔드 개발자</title>
+  <desc id="desc">IntelliJ Light 테마 에디터에 자기소개 Java 클래스를 띄운 배너</desc>
+  <style>
+    .ui { font-family: -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; }
+    .code { font-family: "JetBrains Mono", "SF Mono", Menlo, Consolas, "D2Coding", "Apple SD Gothic Neo", "Malgun Gothic", monospace; font-size: 12.5px; }
+    .caret { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <!-- 창 테두리와 제목 표시줄 -->
+  <rect x="0.5" y="0.5" width="839" height="271" rx="10" fill="#FFFFFF" stroke="#DFE1E5"/>
+  <path d="M10.5 0.5 H829.5 A10 10 0 0 1 839.5 10.5 V28 H0.5 V10.5 A10 10 0 0 1 10.5 0.5 Z" fill="#F2F3F5"/>
+  <circle cx="16" cy="14" r="5.5" fill="#FF5F57"/>
+  <circle cx="34" cy="14" r="5.5" fill="#FEBC2E"/>
+  <circle cx="52" cy="14" r="5.5" fill="#28C840"/>
+  <text x="420" y="18" text-anchor="middle" class="ui" font-size="11" fill="#6C707E">dekim2018 – DaEun.java</text>
+  <line x1="0.5" y1="28.5" x2="839.5" y2="28.5" stroke="#DFE1E5"/>
+
+  <!-- 왼쪽 Project 트리 -->
+  <rect x="1" y="29" width="199" height="221" fill="#F7F8FA"/>
+  <line x1="200.5" y1="29" x2="200.5" y2="250" stroke="#DFE1E5"/>
+  <g class="ui" font-size="11.5">
+    <text x="12" y="48" fill="#000000" font-weight="600">Project</text>
+    <path d="M58 42 l3 3 l3 -3" fill="none" stroke="#818594" stroke-width="1.2"/>
+
+    <path d="M12 68 l3 3 l3 -3" fill="none" stroke="#818594" stroke-width="1.2"/>
+    <rect x="24" y="63" width="13" height="10" rx="2" fill="#7FB0F5"/>
+    <text x="42" y="72" fill="#000000" font-weight="600">dekim2018</text>
+
+    <path d="M24 90 l3 3 l3 -3" fill="none" stroke="#818594" stroke-width="1.2"/>
+    <rect x="36" y="85" width="13" height="10" rx="2" fill="#E2B05B"/>
+    <text x="54" y="94" fill="#000000">projects</text>
+
+    <rect x="1" y="102" width="199" height="20" fill="#D5E1FF"/>
+    <g font-size="8" font-weight="700" text-anchor="middle" fill="#FFFFFF">
+      <circle cx="54" cy="112" r="6" fill="#3574F0"/><text x="54" y="115">C</text>
+      <circle cx="54" cy="134" r="6" fill="#3574F0"/><text x="54" y="137">C</text>
+      <circle cx="54" cy="156" r="6" fill="#3574F0"/><text x="54" y="159">C</text>
+      <circle cx="54" cy="178" r="6" fill="#3574F0"/><text x="54" y="181">C</text>
+      <circle cx="42" cy="224" r="6" fill="#55A76A"/><text x="42" y="227">I</text>
+    </g>
+    <text x="66" y="116" fill="#000000">Palette-BE</text>
+    <text x="66" y="138" fill="#000000">ErrDeck</text>
+    <text x="66" y="160" fill="#000000">CoPage</text>
+    <text x="66" y="182" fill="#000000">FanPaLive</text>
+
+    <path d="M25 199 l3 3 l-3 3" fill="none" stroke="#818594" stroke-width="1.2"/>
+    <rect x="36" y="195" width="13" height="10" rx="2" fill="#E2B05B"/>
+    <text x="54" y="204" fill="#000000">career</text>
+    <text x="96" y="204" fill="#818594">2021 ~ 2024</text>
+    <text x="54" y="228" fill="#000000">BackendDeveloper</text>
+  </g>
+
+  <!-- 에디터 탭 -->
+  <rect x="201" y="29" width="638" height="26" fill="#F7F8FA"/>
+  <line x1="201" y1="55.5" x2="839" y2="55.5" stroke="#EBECF0"/>
+  <rect x="201" y="29" width="122" height="26" fill="#FFFFFF"/>
+  <rect x="201" y="53" width="122" height="2" fill="#3574F0"/>
+  <g class="ui" font-size="11.5">
+    <circle cx="216" cy="42" r="5.5" fill="#3574F0"/>
+    <text x="216" y="45" text-anchor="middle" font-size="7.5" font-weight="700" fill="#FFFFFF">C</text>
+    <text x="227" y="46" fill="#000000">DaEun.java</text>
+    <path d="M304 39 l6 6 m0 -6 l-6 6" stroke="#A8ADBD" stroke-width="1.2"/>
+    <circle cx="340" cy="42" r="5.5" fill="#3574F0"/>
+    <text x="340" y="45" text-anchor="middle" font-size="7.5" font-weight="700" fill="#FFFFFF">C</text>
+    <text x="351" y="46" fill="#6C707E">SettlementJob.java</text>
+    <text x="478" y="46" fill="#6C707E">README.md</text>
+  </g>
+
+  <!-- 현재 줄 강조 -->
+  <rect x="242" y="120" width="597" height="19" fill="#FCFAED"/>
+
+  <!-- 전구 아이콘 -->
+  <g transform="translate(233 121)">
+    <circle cx="5" cy="6" r="4.6" fill="#F2C55C"/>
+    <rect x="3" y="10" width="4" height="3" rx="1" fill="#A8ADBD"/>
+  </g>
+
+  <!-- 코드 -->
+  <g class="code">
+    <g fill="#AEB3C2" text-anchor="end">
+      <text x="228" y="76">1</text><text x="228" y="95">2</text><text x="228" y="114">3</text>
+      <text x="228" y="133">4</text><text x="228" y="152">5</text><text x="228" y="171">6</text>
+      <text x="228" y="190">7</text><text x="228" y="209">8</text><text x="228" y="228">9</text>
+      <text x="228" y="247">10</text>
+    </g>
+
+    <text x="252.0" y="76" fill="#9E880D" textLength="75.5" lengthAdjust="spacingAndGlyphs">@Developer</text>
+    <text x="327.5" y="76" fill="#080808" textLength="7.5" lengthAdjust="spacingAndGlyphs">(</text>
+    <rect x="337.1" y="65" width="52.9" height="15" rx="3" fill="#EBECF0"/>
+    <text x="340.1" y="76" font-size="10.5" fill="#808080" textLength="39.0" lengthAdjust="spacingAndGlyphs">years:</text>
+    <text x="395.4" y="76" fill="#1750EB" textLength="7.5" lengthAdjust="spacingAndGlyphs">3</text>
+    <text x="403.0" y="76" fill="#080808" textLength="7.5" lengthAdjust="spacingAndGlyphs">)</text>
+    <text x="252.0" y="95" fill="#0033B3" textLength="90.6" lengthAdjust="spacingAndGlyphs">public class</text>
+    <text x="350.1" y="95" fill="#080808" textLength="37.8" lengthAdjust="spacingAndGlyphs">DaEun</text>
+    <text x="395.4" y="95" fill="#0033B3" textLength="75.5" lengthAdjust="spacingAndGlyphs">implements</text>
+    <text x="478.5" y="95" fill="#080808" textLength="135.9" lengthAdjust="spacingAndGlyphs">BackendDeveloper {</text>
+    <text x="282.2" y="114" fill="#0033B3" textLength="98.1" lengthAdjust="spacingAndGlyphs">private final</text>
+    <text x="387.9" y="114" fill="#080808" textLength="45.3" lengthAdjust="spacingAndGlyphs">String</text>
+    <text x="440.8" y="114" fill="#871094" textLength="37.8" lengthAdjust="spacingAndGlyphs">stack</text>
+    <text x="486.0" y="114" fill="#080808" textLength="7.5" lengthAdjust="spacingAndGlyphs">=</text>
+    <text x="501.1" y="114" fill="#067D17" textLength="143.4" lengthAdjust="spacingAndGlyphs">&quot;Java, Spring Boot&quot;</text>
+    <text x="644.6" y="114" fill="#080808" textLength="7.5" lengthAdjust="spacingAndGlyphs">;</text>
+    <text x="282.2" y="133" fill="#0033B3" textLength="98.1" lengthAdjust="spacingAndGlyphs">private final</text>
+    <text x="387.9" y="133" fill="#080808" textLength="45.3" lengthAdjust="spacingAndGlyphs">String</text>
+    <text x="440.8" y="133" fill="#871094" font-weight="700" textLength="45.3" lengthAdjust="spacingAndGlyphs">domain</text>
+    <text x="493.6" y="133" fill="#080808" textLength="7.5" lengthAdjust="spacingAndGlyphs">=</text>
+    <text x="508.7" y="133" fill="#067D17" font-weight="700" textLength="81.5" lengthAdjust="spacingAndGlyphs">&quot;결제, 정산&quot;</text>
+    <text x="590.2" y="133" fill="#080808" textLength="7.5" lengthAdjust="spacingAndGlyphs">;</text>
+    <rect class="caret" x="598.8" y="122" width="1.6" height="14" fill="#000000"/>
+    <text x="282.2" y="171" fill="#8C8C8C" font-style="italic" textLength="299.0" lengthAdjust="spacingAndGlyphs">// 같은 문제가 두 번 생기면 구조로 해결합니다</text>
+    <text x="282.2" y="190" fill="#0033B3" textLength="45.3" lengthAdjust="spacingAndGlyphs">public</text>
+    <text x="335.1" y="190" fill="#080808" textLength="45.3" lengthAdjust="spacingAndGlyphs">Result</text>
+    <text x="387.9" y="190" fill="#00627A" textLength="37.8" lengthAdjust="spacingAndGlyphs">solve</text>
+    <text x="425.6" y="190" fill="#080808" textLength="143.4" lengthAdjust="spacingAndGlyphs">(Problem problem) {</text>
+    <text x="312.4" y="209" fill="#0033B3" textLength="45.3" lengthAdjust="spacingAndGlyphs">return</text>
+    <text x="365.2" y="209" fill="#080808" textLength="151.0" lengthAdjust="spacingAndGlyphs">problem.repeated() ?</text>
+    <rect x="522.8" y="197" width="92.6" height="16" rx="2" fill="#EDEBFC"/>
+    <text x="523.8" y="209" fill="#080808" font-weight="700" textLength="90.6" lengthAdjust="spacingAndGlyphs">fixStructure</text>
+    <text x="614.4" y="209" fill="#080808" textLength="83.0" lengthAdjust="spacingAndGlyphs">() : fix();</text>
+    <text x="282.2" y="228" fill="#080808" textLength="7.5" lengthAdjust="spacingAndGlyphs">}</text>
+    <text x="252.0" y="247" fill="#080808" textLength="7.5" lengthAdjust="spacingAndGlyphs">}</text>
+  </g>
+
+  <!-- 오른쪽 검사 표시 -->
+  <path d="M822 63 l3 3 l6 -6" fill="none" stroke="#55A76A" stroke-width="1.6"/>
+
+  <!-- 상태 표시줄 -->
+  <path d="M0.5 250 H839.5 V261.5 A10 10 0 0 1 829.5 271.5 H10.5 A10 10 0 0 1 0.5 261.5 Z" fill="#F7F8FA"/>
+  <line x1="0.5" y1="250.5" x2="839.5" y2="250.5" stroke="#DFE1E5"/>
+  <g class="ui" font-size="10.5" fill="#6C707E">
+    <text x="12" y="265">dekim2018 › projects › DaEun</text>
+    <text x="828" y="265" text-anchor="end" xml:space="preserve">4:38    LF    UTF-8    4 spaces    main</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowOWZmMDUyNS05YTc1LTQ5NjItOTE1Yy05OTNkMWRmZmMyZGUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaI8njGbhI4w3SfaTwVkrwnkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3N2UwMDUzMS04MGIyLTQxNmItOGI0Ny03MTc2ODY5NGUyYmZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNomRUeorO4bsfNptSSJwhsUgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg5bY7c4b5jkfTk1R1ItQefnQ5NdB5hHi67LnMo739zimkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaG0a496IfPKVU1F7SpdxGaUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINeQCaWrwWeOjYPF8KTq/iYyjd9sewCXFC3IizcJvTs9ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSRTZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjA5ZmYwNTI1LTlhNzUtNDk2Mi05MTVjLTk5M2QxZGZmYzJkZS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjVmMjNiMDk4LWU3NmEtNGE1My05NzYwLTFiMGVmOGViYWZmN3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDltjtzhvmOR9OTVHUi1B5+dDk10HmEeLrsucyjvf3OKaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggNHAvm/YZlP0Q4BqTrv5CRwxM6MXLTNTrEBIRQ3YjQFKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggUlVP9ZMNa8mT1lIx/8K65wIJS3U0uw53VGF0hKNOKA90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQG6TFZR/ifb7O8lAiSxOZ/fD/89pVFFqKjy/X3TpdLXC8WaX4QZJtW+ELr9NzhFbp9tVpZKAt7Ulw15LQYqdkHg=</c2pa:manifest></metadata></svg>
